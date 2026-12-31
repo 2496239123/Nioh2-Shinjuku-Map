@@ -2,6 +2,8 @@
 
 r53 正式安装包请在 **[Releases 下载区](https://github.com/2496239123/Nioh2-Shinjuku-Map/releases)** 下载。
 
+使用 Musubi 的玩家请参阅 [新宿地图 53.1 · Musubi 适配版 0.3.1](docs/Musubi-0.3.1.md)。该版本使用 `mods/ShinjukuMap` 目录，请勿与下方 r53 安装包混装。
+
 ## 选择版本
 
 | 安装包 | 适合的玩家 | 加载方式 |
